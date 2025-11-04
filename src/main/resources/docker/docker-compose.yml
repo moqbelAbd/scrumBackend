@@ -1,0 +1,11 @@
+name: 'scrum'
+services:
+  scrum-postgresql:
+    image: postgres:17.6
+    environment:
+#      backend-domain: localhost:8080
+      POSTGRES_DB: scrum_db
+      POSTGRES_USER: scrum_db_user
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "5432:5432"
